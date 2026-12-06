@@ -35,6 +35,7 @@ PORTALS = {
     "proscai": "Proscai",
     "soft_restaurant": "SoftRestaurant",
     "template": "Template",
+    "toven": "Toven",
     "waldos": "Waldos",
     "walmart": "Walmart",
 }
