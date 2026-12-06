@@ -150,7 +150,7 @@ Run any script with `--help` for its arguments.
 | Restaurants on Soft Restaurant, with two portals (mefacturo.com and mefacturo.mx links) | [`reference/soft-restaurant.md`](reference/soft-restaurant.md) | [`soft_restaurant.py`](scripts/soft_restaurant.py) (mefacturo.com only) | no |
 | Toven (teagradece.mx): KFC, Holy Cow and other restaurants | [`reference/toven.md`](reference/toven.md) | [`toven.py`](scripts/toven.py) | no |
 | Waldo's | [`reference/waldos.md`](reference/waldos.md) | [`waldos.py`](scripts/waldos.py) | no |
-| Walmart | [`reference/walmart.md`](reference/walmart.md) | [`walmart.py`](scripts/walmart.py) | no |
+| Walmart de México: Walmart, Sam's Club, Bodega Aurrerá, Walmart Express | [`reference/walmart.md`](reference/walmart.md) | [`walmart.py`](scripts/walmart.py) | no |
 
 ## A new portal
 

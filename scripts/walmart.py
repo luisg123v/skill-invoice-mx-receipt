@@ -2,7 +2,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["playwright", "tomli; python_version < '3.11'"]
 # ///
-"""Invoice a Walmart receipt on facturacion-clientes.walmart.com.
+"""Invoice a receipt of a Walmart de México store on facturacion-clientes.walmart.com.
 
 Usage:
     walmart.py --tc 1234567890123456789012 --tr 01234 --forma "Tarjeta de crédito" \

@@ -1,4 +1,4 @@
-# Walmart
+# Walmart de México (Walmart, Sam's Club, Bodega Aurrerá, Walmart Express)
 
 - **Issuer:** Nueva Wal Mart de Mexico
 - **RFC:** `NWM9709244W4`
@@ -7,6 +7,13 @@
   [`walmart.py`](../scripts/walmart.py)
 
 `https://facturacion.walmartmexico.com.mx/` redirects to the portal.
+
+The portal invoices the receipts of every store of Walmart de México:
+
+- Walmart
+- Sam's Club
+- Bodega Aurrerá
+- Walmart Express (formerly Superama)
 
 ## Where the data is on the receipt
 
@@ -50,7 +57,7 @@ NoIdentificacion.
 
 ## Limits
 
-- **Deadline:** unknown.
+- **Deadline:** the month of the purchase for Bodega Aurrerá; unknown for the other stores.
 - **Not invoiced:** the portal's form says "Vales electrónicos y de papel, certificados de regalo,
   gift card y cupones pre pagados no serán Facturados."
 
