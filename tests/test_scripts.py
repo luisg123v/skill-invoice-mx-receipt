@@ -34,6 +34,7 @@ PORTALS = {
     "oxxo": "Oxxo",
     "proscai": "Proscai",
     "soft_restaurant": "SoftRestaurant",
+    "teagradece": "Teagradece",
     "template": "Template",
     "waldos": "Waldos",
     "walmart": "Walmart",
