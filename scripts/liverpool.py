@@ -80,7 +80,8 @@ class Liverpool(InvoicePortal):
             print("SAVED DATA: %s" % self.text(".MuiModal-root"))
             self.page.click("text=Seleccionar >> nth=0")
             self.page.locator(name_field_enabled).wait_for()
-        self.page.check("input[name=persona][value=fisica]")
+        person_type = "fisica" if self.receiver.is_person else "moral"
+        self.page.check("input[name=persona][value=%s]" % person_type)
         self.choose("regime", self.regime(), "Régimen fiscal")
         # The Uso CFDI options depend on the regime.
         self.choose("useCFDI", self.args.uso, "Uso CFDI")

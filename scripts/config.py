@@ -145,6 +145,14 @@ class Receiver:
         """Return the full name, as registered with the SAT."""
         return "%s %s" % (self.first_names, self.last_names)
 
+    @property
+    def is_person(self):
+        """Return whether the receiver is a person (persona física), not a company.
+
+        A person's RFC has 13 characters, and a company's 12.
+        """
+        return len(self.rfc) == 13
+
     def regime_for(self, usage):
         """Return the first of the receiver's regimes that the Uso CFDI admits."""
         if usage not in CFDI_USAGES:

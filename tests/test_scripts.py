@@ -109,6 +109,14 @@ def test_load_config_one_last_name(import_script, config_path):
     assert receiver.name == "JUAN PEREZ"
 
 
+@pytest.mark.parametrize(
+    ("rfc", "expected"), [("PEMJ800101AB1", True), ("EMP800101AB1", False)]
+)
+def test_is_person(config, rfc, expected):
+    config.receiver.rfc = rfc
+    assert config.receiver.is_person is expected
+
+
 def test_load_config_address(import_script, config_path):
     config_path.write_text(
         config_path.read_text().replace(

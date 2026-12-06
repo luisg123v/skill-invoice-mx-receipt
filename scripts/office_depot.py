@@ -126,10 +126,7 @@ class OfficeDepot(InvoicePortal):
         # Each choice asks the portal for the options of the next menu, which an open
         # menu doesn't show when they arrive later, so the script waits for them.
         with self.expect_response_from("getRegimenFiscalList"):
-            # The RFC of a person has 13 characters, and a company's 12.
-            person = self.pick(
-                "personType", "F" if len(self.receiver.rfc) == 13 else "M"
-            )
+            person = self.pick("personType", "F" if self.receiver.is_person else "M")
         with self.expect_response_from("getUsageTypeList"):
             regime = self.pick("fiscalRegime", self.regime())
         usage = self.pick("cfdiUse", self.args.uso)
